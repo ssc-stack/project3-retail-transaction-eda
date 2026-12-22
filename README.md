@@ -54,6 +54,35 @@ project3-retail-transaction-eda/
 
 ---
 
+## Visualizations
+
+### 1. Univariate Numerical Distributions
+`final_price` is right-skewed (`skewness = +0.935`), while `product_price` is uniformly distributed across ₹500–₹59,998.
+
+![Univariate Distributions](reports/figures/01_univariate_distributions.png)
+
+### 2. Outlier Detection (IQR & Z-Score)
+1,335 orders (`1.34%`) fall above the IQR upper fence of ₹198,057.68—retained as genuine high-value bulk purchases.
+
+![Outlier Detection](reports/figures/02_outlier_detection.png)
+
+### 3. Pearson Correlation Matrix
+`product_price` (`r = +0.73`) and `quantity` (`r = +0.58`) are the primary drivers of `final_price`, with no multicollinearity among independent variables.
+
+![Pearson Correlation Matrix](reports/figures/03_correlation_matrix.png)
+
+### 4. Category Revenue & Return Rate
+Home & Kitchen leads total revenue (`₹1.09B`), while return rates remain tightly clustered around `14.81%` across all categories.
+
+![Category Revenue and Return Rate](reports/figures/04_category_performance.png)
+
+### 5. Multivariate Interactions
+Low discounts (`0–10%`) preserve the highest total revenue across every category, and Premium customers aged `30–45` show the highest average spend (`₹64.83K`).
+
+![Multivariate Interactions](reports/figures/05_multivariate_interactions.png)
+
+---
+
 ## Quick Start
 
 ```bash
