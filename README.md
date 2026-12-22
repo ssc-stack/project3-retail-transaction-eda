@@ -1,5 +1,6 @@
 # Retail Transaction Exploratory Data Analysis (EDA)
 
+![CI](https://github.com/ssc-stack/project3-retail-transaction-eda/actions/workflows/ci.yml/badge.svg)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
 ![Status](https://img.shields.io/badge/Status-Complete-brightgreen)
 ![Dataset](https://img.shields.io/badge/Rows-100%2C000-informational)
@@ -12,6 +13,9 @@ Comprehensive statistical **Exploratory Data Analysis (EDA)** on a large-scale r
 
 ```text
 project3-retail-transaction-eda/
+├── .github/
+│   └── workflows/
+│       └── ci.yml                            # GitHub Actions CI (ruff + pytest)
 ├── data/
 │   └── raw/
 │       └── retail_large_dataset.csv          # Raw dataset (100,000 × 18)
@@ -29,6 +33,8 @@ project3-retail-transaction-eda/
 │       └── Retail_EDA_NextHikes.pptx         # 8-slide executive presentation
 ├── src/
 │   └── eda_pipeline.py                       # Modular, reproducible Python EDA script
+├── tests/
+│   └── test_pipeline.py                      # Unit tests & dataset schema validation
 ├── .gitignore
 ├── requirements.txt
 └── README.md
@@ -91,6 +97,9 @@ pip install -r requirements.txt
 
 # 2. Run the EDA pipeline
 python src/eda_pipeline.py
+
+# 3. Run unit tests & data validation
+pytest -v
 ```
 
 ---
